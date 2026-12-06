@@ -29,6 +29,7 @@ def main():
 
             else:
                 for idx, (task, done) in enumerate(todo_items.items(), start=1):
+                    print (todo_items)
                     status = "(DONE)" if done else ""
                     print(f"{idx}. {task} {status}")
 
